@@ -1,0 +1,1 @@
+The Student Result Management System (SRMS) is a Spring Boot-based web application designed to simplify the process of managing student academic data. It enables administrators to store, update, and view student details, subjects, and marks efficiently. The system automatically calculates grades and displays individual student results through a clean user interface.
